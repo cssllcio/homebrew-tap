@@ -1,15 +1,15 @@
 class Vibrai < Formula
   desc "CLI + MCP server for Ableton Live"
-  homepage "https://vibrai.com"
+  homepage "https://vibrai.io"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://downloads.vibrai.com/v1.7.4/vibrai-1.7.4-osx-arm64-cli.tar.gz"
+      url "https://downloads.vibrai.io/v1.7.4/vibrai-1.7.4-osx-arm64-cli.tar.gz"
       sha256 "73e0645d3be8acc367af7de05761573c81c1f65bbd4665fce3527183580a7e65"
     end
     on_intel do
-      url "https://downloads.vibrai.com/v1.7.4/vibrai-1.7.4-osx-x64-cli.tar.gz"
+      url "https://downloads.vibrai.io/v1.7.4/vibrai-1.7.4-osx-x64-cli.tar.gz"
       sha256 "82132ee65c92a136cc402a0265a7a6c990fd8f1fcf32b8958060bd15807c122b"
     end
   end
