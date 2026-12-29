@@ -5,12 +5,12 @@ class Vibrai < Formula
 
   on_macos do
     on_arm do
-      url "https://downloads.vibrai.io/v1.7.4/vibrai-1.7.4-osx-arm64-cli.tar.gz"
-      sha256 "73e0645d3be8acc367af7de05761573c81c1f65bbd4665fce3527183580a7e65"
+      url "https://downloads.vibrai.io/v1.7.5/vibrai-1.7.5-osx-arm64-cli.tar.gz"
+      sha256 "e73e6f413d9c90ae52297fc7a38a5882fc07ed1668beee00941e09266040ee91"
     end
     on_intel do
-      url "https://downloads.vibrai.io/v1.7.4/vibrai-1.7.4-osx-x64-cli.tar.gz"
-      sha256 "82132ee65c92a136cc402a0265a7a6c990fd8f1fcf32b8958060bd15807c122b"
+      url "https://downloads.vibrai.io/v1.7.5/vibrai-1.7.5-osx-x64-cli.tar.gz"
+      sha256 "6a3f08ceea87d683b044e787ce09c9ded4cab99560b4cf1d08dc1da84936fb8d"
     end
   end
 
